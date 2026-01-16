@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Join Meeting Embedder",
+  "version": "1.0",
+  "description": "Embed meeting URL into rich text content automatically.",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
