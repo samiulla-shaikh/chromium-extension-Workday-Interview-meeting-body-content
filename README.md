@@ -1,11 +1,9 @@
-# Chromium Browser Extension – [Your Extension Name]
+# Chromium Browser Extension – Workday interview meeting invite body verbiage
 
-This browser extension adds [brief description of what it does].
+This browser extension adds 
 
 ## Features
-- Works on Chromium-based browsers (Chrome, Edge, Brave)
-- [Feature 1]
-- [Feature 2]
+
 
 ## Installation (Developer Mode)
 1. Download or clone this repository
